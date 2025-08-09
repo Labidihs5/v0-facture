@@ -1,0 +1,12 @@
+{
+  "database": {
+    "provider": "neon",
+    "url": "postgresql://neondb_owner:npg_6FgGQ3tMTnaR@ep-holy-frost-a23erwvq-pooler.eu-central-1.aws.neon.tech/prjcnam?sslmode=require&channel_binding=require",
+    "configured": true,
+    "lastUpdated": "2025-08-06T10:32:11.459Z"
+  },
+  "app": {
+    "name": "CNAM Factures",
+    "version": "1.0.0"
+  }
+}
