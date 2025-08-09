@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+   Thème principal de l'application 
+  <style name="AppTheme" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+    <item name="colorPrimary">@color/colorPrimary</item>
+    <item name="colorPrimaryVariant">@color/colorPrimaryDark</item>
+    <item name="colorSecondary">@color/colorAccent</item>
+
+    <item name="android:statusBarColor">@color/status_bar_color</item>
+    <item name="android:navigationBarColor">@color/navigation_bar_color</item>
+
+    <item name="android:windowBackground">@color/window_background</item>
+  </style>
+
+   Thème Splash basé sur Android 12 SplashScreen API + AndroidX 
+  <style name="Theme.Splash" parent="Theme.SplashScreen">
+     Couleur de fond de l'écran de démarrage 
+    <item name="windowSplashScreenBackground">@color/splash_background</item>
+     Icône animée ou statique (utilise l'icône du lanceur par défaut) 
+    <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+     Thème utilisé après l'écran de splash 
+    <item name="postSplashScreenTheme">@style/AppTheme</item>
+  </style>
+
+</resources>
