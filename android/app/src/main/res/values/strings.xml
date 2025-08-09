@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">CNAM Facturation</string>
+    <string name="title_activity_main">CNAM Facturation</string>
+    <string name="package_name">com.cnam.facturation</string>
+    <string name="custom_url_scheme">com.cnam.facturation</string>
+</resources>

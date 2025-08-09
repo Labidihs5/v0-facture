@@ -1,0 +1,28 @@
+{
+  "appId": "com.cnam.facturation",
+  "appName": "CNAM Facturation",
+  "webDir": "out",
+  "bundledWebRuntime": false,
+  "plugins": {
+    "Camera": {
+      "permissions": ["camera"]
+    },
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#3b82f6",
+      "showSpinner": true,
+      "spinnerColor": "#ffffff"
+    }
+  },
+  "android": {
+    "allowMixedContent": true,
+    "minWebViewVersion": 60,
+    "buildOptions": {
+      "keystorePath": "release-key.keystore",
+      "keystoreAlias": "cnam-key"
+    }
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}
