@@ -1,0 +1,11 @@
+ext {
+    cdvMinSdkVersion = 22
+    cdvCompileSdkVersion = 34
+    cdvTargetSdkVersion = 34
+    cdvVersionCode = 1
+    cdvBuildToolsVersion = '34.0.0'
+    cdvReleaseSigningPropertiesFile = 'release-signing.properties'
+    cdvDebugSigningPropertiesFile = 'debug-signing.properties'
+    cdvBuildMultipleApks = false
+    cdvBuildArch = false
+}
