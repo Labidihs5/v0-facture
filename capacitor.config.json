@@ -1,0 +1,14 @@
+{
+  "appId": "com.example.prjcnam",
+  "appName": "PrjCNAM",
+  "webDir": "out",
+  "server": {
+    "androidScheme": "https",
+    "cleartext": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 0
+    }
+  }
+}
